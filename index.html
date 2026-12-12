@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6efe7">
+  <title>For Ramitha — always, with love</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --paper:#fbf7f1; --cream:#f3e9df; --ink:#403832; --muted:#81746b;
+      --rose:#bd817b; --line:#e8dcd0; --sage:#a5aa91; --white:#fffdf9;
+    }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; color:var(--ink); background:var(--paper); font-family:"DM Sans",sans-serif; line-height:1.75; }
+    body:before { content:""; position:fixed; inset:0; pointer-events:none; opacity:.17; z-index:-1;
+      background-image:radial-gradient(#bba997 .65px,transparent .65px); background-size:8px 8px; }
+    .hero { min-height:94vh; display:grid; place-items:center; padding:5rem 1.2rem; text-align:center;
+      background:linear-gradient(135deg,#f3e6dc 0%,#fbf7f1 54%,#e9e8dc 100%); position:relative; overflow:hidden; }
+    .hero:before,.hero:after { content:""; position:absolute; width:190px; height:245px; background:#fffaf2;
+      box-shadow:0 12px 35px #78665722; transform:rotate(-11deg); opacity:.55; }
+    .hero:before { left:-95px; top:12%; } .hero:after { right:-100px; bottom:8%; transform:rotate(12deg); }
+    .hero-inner { position:relative; z-index:1; max-width:700px; }
+    .eyebrow { text-transform:uppercase; letter-spacing:.22em; color:var(--rose); font-size:.68rem; font-weight:600; }
+    h1,h2,h3 { font-family:"Playfair Display",serif; font-weight:400; }
+    h1 { font-size:clamp(4rem,13vw,7.8rem); line-height:.98; margin:1.1rem 0; }
+    h1 em { color:var(--rose); font-weight:400; }
+    .hero-sub { max-width:520px; margin:1.4rem auto 0; color:var(--muted); font-size:1.05rem; }
+    .scribble { font-family:"Caveat",cursive; color:var(--rose); font-size:1.65rem; transform:rotate(-4deg); margin-top:1.5rem; }
+    .pill-link { display:inline-block; margin-top:1.8rem; border:1px solid #c99c93; padding:.75rem 1.25rem; border-radius:50px;
+      color:var(--ink); text-decoration:none; font-size:.83rem; transition:.2s; background:#fffaf3aa; }
+    .pill-link:hover { background:white; transform:translateY(-2px); }
+    .wrap { width:min(900px,90%); margin:auto; }
+    section { padding:6rem 0; }
+    .letter-section { background:var(--paper); }
+    .letter-card { max-width:720px; margin:auto; padding:clamp(1.5rem,5vw,3.5rem); background:var(--white);
+      border:1px solid var(--line); box-shadow:0 18px 45px #5746370c; position:relative; transform:rotate(-.35deg); }
+    .letter-card:before { content:""; position:absolute; top:-13px; left:42%; width:105px; height:27px; background:#d9b8a58c; transform:rotate(-3deg); }
+    h2 { font-size:clamp(2.4rem,6vw,4rem); line-height:1.12; margin:.5rem 0 1.4rem; }
+    .letter-card p { font-family:"Playfair Display",serif; font-size:1.13rem; line-height:1.9; }
+    .hand { font-family:"Caveat",cursive!important; font-size:1.8rem!important; color:var(--rose); margin-top:2rem; }
+    .memory-section { background:#f0e8df; }
+    .section-head { text-align:center; max-width:650px; margin:0 auto 2.8rem; }
+    .section-head p { color:var(--muted); }
+    .gallery { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:2rem 1.5rem; align-items:start; }
+    .polaroid { background:#fffdfa; padding:12px 12px 17px; box-shadow:0 9px 24px #5b4a3b17; position:relative; }
+    .polaroid:nth-child(odd) { transform:rotate(-2deg); }
+    .polaroid:nth-child(even) { transform:rotate(2deg); margin-top:2rem; }
+    .polaroid:before { content:""; position:absolute; top:-10px; left:42%; width:70px; height:20px; background:#d4b5a080; transform:rotate(-4deg); }
+    .polaroid img { display:block; width:100%; aspect-ratio:4/5; object-fit:cover; background:#e8ded3; }
+    .polaroid figcaption { padding:12px 5px 0; text-align:center; font-family:"Caveat",cursive; font-size:1.35rem; color:#74665d; }
+    .placeholder { aspect-ratio:4/5; display:grid; place-items:center; text-align:center; padding:1rem; color:#8b7c70;
+      background:repeating-linear-gradient(135deg,#eee5dc,#eee5dc 12px,#f5eee7 12px,#f5eee7 24px); font-size:.85rem; }
+    .video-section { background:#fbf7f1; }
+    .video-card { max-width:620px; margin:auto; padding:12px; background:#fffdfa; box-shadow:0 12px 32px #5b4a3b17; transform:rotate(.5deg); }
+    .video-card video { display:block; width:100%; max-height:72vh; object-fit:contain; background:#211b1b; }
+    .video-card figcaption { padding:12px 6px 4px; text-align:center; font-family:"Caveat",cursive; font-size:1.4rem; color:#74665d; }
+    .music-section { background:#eee8df; text-align:center; }
+    .music-card { max-width:700px; margin:auto; padding:clamp(1.5rem,5vw,3rem); background:#fffdfa; border:1px solid var(--line); box-shadow:0 12px 30px #5b4a3b10; }
+    .music-note { color:var(--muted); max-width:520px; margin:0 auto 1.5rem; }
+    .song-links { display:grid; gap:.8rem; max-width:480px; margin:1.5rem auto 0; }
+    .song-link { display:flex; justify-content:space-between; align-items:center; gap:1rem; padding:1rem 1.1rem; border:1px solid var(--line); border-radius:14px; text-align:left; text-decoration:none; color:var(--ink); background:#fbf7f1; transition:.2s; }
+    .song-link:hover { transform:translateY(-2px); background:#f7eee8; }
+    .song-link small { display:block; color:var(--muted); font-size:.76rem; }
+    .song-link span:last-child { color:var(--rose); font-size:1.25rem; }
+    .hero-art { width:min(220px,55vw); aspect-ratio:3/4; object-fit:cover; border:9px solid #fffdfa; box-shadow:0 12px 35px #57463725; transform:rotate(3deg); margin:0 auto 1.6rem; }
+    .future { text-align:center; background:#faf6f0; }
+    .future-card { max-width:700px; margin:auto; padding:2rem 1rem; }
+    .future-copy { color:var(--muted); font-size:1.05rem; }
+    .promise { margin:2rem auto 0; max-width:570px; padding:1.2rem 1.5rem; border-top:1px solid var(--line); border-bottom:1px solid var(--line);
+      font-family:"Playfair Display",serif; font-size:1.35rem; font-style:italic; }
+    footer { text-align:center; padding:2rem 1rem 3rem; color:#97887d; font-family:"Caveat",cursive; font-size:1.35rem; background:#faf6f0; }
+    @media(max-width:600px) { section{padding:4.3rem 0} .gallery{gap:1.2rem .8rem} .polaroid{padding:8px 8px 13px}
+      .polaroid figcaption{font-size:1.12rem} .letter-card p{font-size:1.04rem} }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <img class="hero-art" src="assets/memory-8.jpg" alt="Romantic anime-style illustration of a couple embracing">
+      <div class="eyebrow">a little page, made with a lot of love</div>
+      <h1>For <em>Ramitha.</em></h1>
+      <p class="hero-sub">A few words I want you to hear, a few moments I never want to forget, and a hope for all the memories still ahead of us.</p>
+      <div class="scribble">from my heart, to yours ♡</div>
+      <a class="pill-link" href="#my-note">Turn the page ↓</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="letter-section" id="my-note">
+      <div class="wrap">
+        <article class="letter-card">
+          <div class="eyebrow">page one · the words that matter</div>
+          <h2>I'm so, so sorry.</h2>
+          <p>Ramitha, I wish I could take back the hurt I caused you. I made a mistake, and an unintentional misunderstanding became something that brought you so much pain. I never wanted that for you, but I know that my intentions don't erase the way it made you feel.</p>
+          <p>Knowing that you spent the night crying because of something I did genuinely hurts my heart. You didn't deserve that. You deserved patience, clarity, reassurance and care from me. I'm deeply sorry that, in that moment, I failed to give you those things.</p>
+          <p>I don't want to hide behind the fact that it was unintentional or make excuses for myself. I want to understand what you felt, listen to you properly, and learn from this. Your feelings matter to me — not only when things are happy and easy, but especially when I've hurt you.</p>
+          <p>You are so special to me, Ramitha. I value every little moment we've shared: the time we spent together, the laughter, the conversations, the silly little things that became memories I keep close. You mean a lot more to me than I may always know how to put into words.</p>
+          <p>I know an apology is only a beginning. I want to be more thoughtful with my words, clearer in my communication, and more careful with your heart. I want my actions, consistently, to show you that I mean this.</p>
+          <p>Please take whatever time you need. I don't expect this page to fix everything or ask you to forgive me before you're ready. When you feel comfortable, I want to hear you and understand you without getting defensive.</p>
+          <p class="hand">With all my heart, I'm sorry. ♡</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="memory-section" id="our-memories">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">page two · little pieces of us</div>
+          <h2>Moments I want to keep forever.</h2>
+          <p>Little moments, silly smiles, warm hugs, and all the tiny things that make our story ours.</p>
+        </div>
+        <div class="gallery">
+          <figure class="polaroid"><img src="assets/memory-1.jpg" alt="A mirror selfie together"><figcaption>my favourite kind of close ♡</figcaption></figure>
+          <figure class="polaroid"><img src="assets/memory-2.jpg" alt="A sweet cheek kiss"><figcaption>this little smile of yours</figcaption></figure>
+          <figure class="polaroid"><img src="assets/memory-3.jpg" alt="A happy selfie together"><figcaption>just being silly together</figcaption></figure>
+          <figure class="polaroid"><img src="assets/memory-4.jpg" alt="Our hands held together"><figcaption>your hand feels like home</figcaption></figure>
+          <figure class="polaroid"><img src="assets/memory-5.jpg" alt="A mirror photo and a kiss"><figcaption>one more moment to keep</figcaption></figure>
+          <figure class="polaroid"><img src="assets/memory-6.jpg" alt="A close, affectionate selfie"><figcaption>closer than words can say</figcaption></figure>
+          <figure class="polaroid"><img src="assets/memory-7.jpg" alt="A playful distance-does-not-matter finger drawing"><figcaption>distance doesn't matter ♡</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+
+    <section class="video-section">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">a little moment in motion</div>
+          <h2>One more memory to replay.</h2>
+          <p>I kept the video and removed its original audio, so it plays quietly with no sound.</p>
+        </div>
+        <figure class="video-card">
+          <video controls playsinline muted preload="metadata" poster="assets/memory-1.jpg">
+            <source src="assets/our-little-video-muted.mp4" type="video/mp4">
+            Your browser does not support this video.
+          </video>
+          <figcaption>just us, being us ♡</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="music-section" id="our-songs">
+      <div class="wrap music-card">
+        <div class="eyebrow">our little soundtrack</div>
+        <h2>If our memories had a melody…</h2>
+        <p class="music-note">A few songs that feel like this page. Tap one to listen; they open in YouTube so you can choose the version you love. The page itself stays quiet until you choose to play something.</p>
+        <div class="song-links">
+          <a class="song-link" href="https://www.youtube.com/results?search_query=From+The+Start+Laufey+slowed+reverb" target="_blank" rel="noopener"><span><strong>From the Start</strong><small>Laufey · slowed + reverb</small></span><span>♫</span></a>
+          <a class="song-link" href="https://www.youtube.com/results?search_query=Tum+Hi+Ho+Aashiqui+2+official+audio" target="_blank" rel="noopener"><span><strong>Tum Hi Ho</strong><small>Aashiqui 2 · song</small></span><span>♫</span></a>
+          <a class="song-link" href="https://www.youtube.com/results?search_query=Aashiqui+2+instrumental+music" target="_blank" rel="noopener"><span><strong>Aashiqui 2</strong><small>instrumental soundtrack</small></span><span>♫</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="future">
+      <div class="wrap future-card">
+        <div class="eyebrow">page three · here's to what comes next</div>
+        <h2>More moments. More memories. More us.</h2>
+        <p class="future-copy">I hope life gives us countless more chances to make memories — quiet days, spontaneous plans, long conversations, uncontrollable laughter, new places, and the simplest moments that somehow become our favourites.</p>
+        <p class="future-copy">And alongside all those beautiful moments, I promise to keep learning how to communicate better: to be honest, to listen with patience, to clear up misunderstandings instead of letting them grow, and to treat your feelings with the care they deserve.</p>
+        <div class="promise">I don't just want to remember the good times we've had. I want to keep showing up, keep growing, and create many more beautiful memories with you — for all the time life gives us. ♡</div>
+        <p class="scribble">one day, one conversation, one memory at a time.</p>
+      </div>
+    </section>
+  </main>
+  <footer>made with love, and a sincere apology · for Ramitha ♡</footer>
+</body>
+</html>
